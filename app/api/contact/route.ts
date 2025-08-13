@@ -29,7 +29,7 @@ export async function POST(req: NextRequest) {
     }
 
     // In production, replace these with your actual email service configuration
-    const transporter = nodemailer.createTransporter({
+    const transporter = nodemailer.createTransport({
       // Example configuration for Gmail
       // service: 'gmail',
       // auth: {
